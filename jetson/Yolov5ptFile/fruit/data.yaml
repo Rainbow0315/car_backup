@@ -1,0 +1,12 @@
+train: E:\fruit_data\output20240522\output\trans_output\train\images
+val: E:\fruit_data\output20240522\output\trans_output\valid\images
+test: E:\fruit_data\output20240522\output\trans_output\test\images
+nc: 7
+names:
+  0: apple
+  1: banana
+  2: grape
+  3: kiwi
+  4: orange
+  5: pear
+  6: strawberry

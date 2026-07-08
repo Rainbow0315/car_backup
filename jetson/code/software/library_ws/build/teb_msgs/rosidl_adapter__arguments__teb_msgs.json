@@ -1,0 +1,8 @@
+{
+  "package_name": "teb_msgs",
+  "non_idl_tuples": [
+    "/root/yahboomcar_ros2_ws/software/library_ws/src/teb_local_planner-foxy-devel/teb_msgs:msg/FeedbackMsg.msg",
+    "/root/yahboomcar_ros2_ws/software/library_ws/src/teb_local_planner-foxy-devel/teb_msgs:msg/TrajectoryMsg.msg",
+    "/root/yahboomcar_ros2_ws/software/library_ws/src/teb_local_planner-foxy-devel/teb_msgs:msg/TrajectoryPointMsg.msg"
+  ]
+}

@@ -1,0 +1,298 @@
+[
+  {
+    "type": "leftOpen",
+    "duration": 394
+  },
+  {
+    "type": "forward",
+    "duration": 371
+  },
+  {
+    "type": "leftClose",
+    "duration": 510
+  },
+  {
+    "type": "rightOpen",
+    "duration": 441
+  },
+  {
+    "type": "rightClose",
+    "duration": 464
+  },
+  {
+    "type": "left",
+    "duration": 464
+  },
+  {
+    "type": "leftOpen",
+    "duration": 487
+  },
+  {
+    "type": "leftClose",
+    "duration": 464
+  },
+  {
+    "type": "rightOpen",
+    "duration": 464
+  },
+  {
+    "type": "backward",
+    "duration": 464
+  },
+  {
+    "type": "rightClose",
+    "duration": 487
+  },
+  {
+    "type": "leftOpen",
+    "duration": 464
+  },
+  {
+    "type": "leftClose",
+    "duration": 464
+  },
+  {
+    "type": "rightOpen",
+    "duration": 464
+  },
+  {
+    "type": "rightClose",
+    "duration": 464
+  },
+  {
+    "type": "leftOpen",
+    "duration": 464
+  },
+  {
+    "type": "leftClose",
+    "duration": 464
+  },
+  {
+    "type": "right",
+    "duration": 487
+  },
+  {
+    "type": "turnAround",
+    "duration": 464
+  },
+  {
+    "type": "rightOpen",
+    "duration": 464
+  },
+  {
+    "type": "forward",
+    "duration": 464
+  },
+  {
+    "type": "backward",
+    "duration": 464
+  },
+  {
+    "type": "allOpen",
+    "duration": 464
+  },
+  {
+    "type": "turnAround",
+    "duration": 487
+  },
+  {
+    "type": "forward",
+    "duration": 464
+  },
+  {
+    "type": "backward",
+    "duration": 464
+  },
+  {
+    "type": "turnAround",
+    "duration": 464
+  },
+  {
+    "type": "rightClose",
+    "duration": 487
+  },
+  {
+    "type": "allClose",
+    "duration": 464
+  },
+  {
+    "type": "left",
+    "duration": 464
+  },
+  {
+    "type": "right",
+    "duration": 464
+  },
+  {
+    "type": "allOpen",
+    "duration": 464
+  },
+  {
+    "type": "forward",
+    "duration": 464
+  },
+  {
+    "type": "backward",
+    "duration": 464
+  },
+  {
+    "type": "allClose",
+    "duration": 487
+  },
+  {
+    "type": "left",
+    "duration": 464
+  },
+  {
+    "type": "turnAround",
+    "duration": 464
+  },
+  {
+    "type": "forward",
+    "duration": 464
+  },
+  {
+    "type": "backward",
+    "duration": 464
+  },
+  {
+    "type": "turnAround",
+    "duration": 464
+  },
+  {
+    "type": "forward",
+    "duration": 487
+  },
+  {
+    "type": "backward",
+    "duration": 464
+  },
+  {
+    "type": "leftOpen",
+    "duration": 464
+  },
+  {
+    "type": "leftClose",
+    "duration": 464
+  },
+  {
+    "type": "rightOpen",
+    "duration": 464
+  },
+  {
+    "type": "right",
+    "duration": 487
+  },
+  {
+    "type": "rightClose",
+    "duration": 464
+  },
+  {
+    "type": "turnAround",
+    "duration": 464
+  },
+  {
+    "type": "allOpen",
+    "duration": 464
+  },
+  {
+    "type": "leftOpen",
+    "duration": 394
+  },
+  {
+    "type": "leftClose",
+    "duration": 394
+  },
+  {
+    "type": "rightOpen",
+    "duration": 394
+  },
+  {
+    "type": "rightClose",
+    "duration": 464
+  },
+  {
+    "type": "allClose",
+    "duration": 464
+  },
+  {
+    "type": "leftOpen",
+    "duration": 464
+  },
+  {
+    "type": "leftClose",
+    "duration": 487
+  },
+  {
+    "type": "rightOpen",
+    "duration": 464
+  },
+  {
+    "type": "left",
+    "duration": 464
+  },
+  {
+    "type": "rightClose",
+    "duration": 464
+  },
+  {
+    "type": "leftOpen",
+    "duration": 487
+  },
+  {
+    "type": "leftClose",
+    "duration": 464
+  },
+  {
+    "type": "right",
+    "duration": 464
+  },
+  {
+    "type": "rightOpen",
+    "duration": 464
+  },
+  {
+    "type": "rightClose",
+    "duration": 464
+  },
+  {
+    "type": "leftOpen",
+    "duration": 464
+  },
+  {
+    "type": "leftClose",
+    "duration": 464
+  },
+  {
+    "type": "rightOpen",
+    "duration": 487
+  },
+  {
+    "type": "allOpen",
+    "duration": 464
+  },
+  {
+    "type": "allClose",
+    "duration": 464
+  },
+  {
+    "type": "left",
+    "duration": 464
+  },
+  {
+    "type": "rightClose",
+    "duration": 464
+  },
+  {
+    "type": "leftOpen",
+    "duration": 487
+  },
+  {
+    "type": "leftClose",
+    "duration": 464
+  },
+  {
+    "type": "right",
+    "duration": 464
+  }
+]

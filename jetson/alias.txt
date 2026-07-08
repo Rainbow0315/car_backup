@@ -1,0 +1,46 @@
+alias ros='cd /home/jetson/Rosmaster-App/rosmaster'
+alias run='/home/jetson/Rosmaster-App/rosmaster/start_app.sh'
+alias start='python rosmaster_pid.py 1 50 40 2000'
+alias stop='python rosmaster_pid.py 7 50 40 2000'
+
+alias app='cd /home/jetson/Rosmaster-App/rosmaster;python3 app_sim_run.py'
+alias back='if [ ! -d ~/.valid ] ; then  mkdir -p ~/.valid;fi;cp ~/Rosmaster-App/rosmaster/license.json ~/.valid/;cp ~/Rosmaster-App/rosmaster/enc.txt ~/.valid'
+alias restore='cp ~/.valid/license.json ~/Rosmaster-App/rosmaster/;cp ~/.valid/enc.txt ~/Rosmaster-App/rosmaster/'
+
+alias s='docker start b4'
+alias t='docker stop b4'
+alias d='docker exec -it b4 /bin/bash'
+
+alias pid1='cd /home/jetson/Rosmaster-App/rosmaster;python3 pid.py 1 100 5 800 0.8 0.06 0.5'
+
+
+alias work='cd /root/yahboomcar_ros2_ws/yahboomcar_ws/src/yahboomcar_bringup/yahboomcar_bringup'
+alias home='cd /root/yahboomcar_ros2_ws'
+alias lib='cd /root/yahboomcar_ros2_ws/software/py_install_V3.3.1/Rosmaster_Lib'
+
+alias b='cd /root/yahboomcar_ros2_ws/yahboomcar_ws'
+alias nav='cd /root/yahboomcar_ros2_ws/yahboomcar_ws/src/yahboomcar_nav/params'
+alias map='cd /root/yahboomcar_ros2_ws/yahboomcar_ws/src/yahboomcar_nav/maps/'
+alias n1='ros2 launch yahboomcar_nav laser_bringup_launch.py'
+alias n2='ros2 launch yahboomcar_nav display_nav_launch.py'
+alias n3='ros2 launch yahboomcar_nav navigation_dwa_launch.py'
+alias n4='ros2 launch yahboomcar_nav navigation_teb_launch.py'
+
+alias m1='ros2 launch yahboomcar_nav map_gmapping_launch.py'
+alias m2='ros2 launch yahboomcar_nav display_map_launch.py'
+alias m3='ros2 run yahboomcar_ctrl yahboom_keyboard'
+alias m4='ros2 launch yahboomcar_nav save_map_launch.py'
+
+alias r='ros2 launch yahboomcar_bringup yahboomcar_bringup_X3_launch.py'
+alias test108="ros2 topic pub --rate 10 --times 100 /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.08}, angular: {z: 0.0}}' && ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.0}, angular: {z: 0.0}}'"
+alias test110="ros2 topic pub --rate 10 --times 100 /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.10}, angular: {z: 0.0}}' && ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.0}, angular: {z: 0.0}}'"
+alias test112="ros2 topic pub --rate 10 --times 100 /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.12}, angular: {z: 0.0}}' && ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.0}, angular: {z: 0.0}}'"
+
+alias test205="ros2 topic pub --rate 10 --times 100 /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.0}, angular: {z: 0.5}}' && ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.0}, angular: {z: 0.0}}'"
+alias test208="ros2 topic pub --rate 10 --times 100 /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.0}, angular: {z: 0.8}}' && ros2 topic pub --once /cmd_vel geometry_msgs/msg/Twist '{linear: {x: 0.0}, angular: {z: 0.0}}'"
+alias l='ros2 run yahboomcar_bringup calibrate_linear_X3'
+alias w='ros2 run yahboomcar_bringup calibrate_angular_X3'
+alias c='ros2 run rqt_reconfigure rqt_reconfigure'
+alias o='ros2 topic echo /odom'
+
+

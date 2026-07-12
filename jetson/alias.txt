@@ -25,6 +25,8 @@ alias n1='ros2 launch yahboomcar_nav laser_bringup_launch.py'
 alias n2='ros2 launch yahboomcar_nav display_nav_launch.py'
 alias n3='ros2 launch yahboomcar_nav navigation_dwa_launch.py'
 alias n4='ros2 launch yahboomcar_nav navigation_teb_launch.py'
+alias n5='ros2 launch yahboomcar_nav navigation_dwa_fast_launch.py'
+alias n6='ros2 launch yahboomcar_nav navigation_dwa_candidate_launch.py'
 
 alias m1='ros2 launch yahboomcar_nav map_gmapping_launch.py'
 alias m2='ros2 launch yahboomcar_nav display_map_launch.py'

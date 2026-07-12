@@ -2,3 +2,37 @@
 *.pt
 *.so
 ORBvoc.txt
+
+# Python bytecode/cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python package/build outputs
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Native compile outputs
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.dylib
+*.exe
+*.out
+
+# Python virtual environments
+.venv/
+venv/
+env/
+jetson/pose/mp_env/
+
+# ROS/colcon generated workspaces
+jetson/code/software/library_ws/install/
+jetson/code/software/library_ws/log/
+jetson/code/yahboomcar_ws/build/
+jetson/code/yahboomcar_ws/install/
+jetson/code/yahboomcar_ws/log/

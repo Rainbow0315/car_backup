@@ -12,7 +12,8 @@ setup(
         ('share/ament_index/resource_index/packages',
             ['resource/' + package_name]),
         ('share/' + package_name, ['package.xml']),
-        (os.path.join('share',package_name,'launch'),glob(os.path.join('launch','*launch.py')))
+        (os.path.join('share',package_name,'launch'),glob(os.path.join('launch','*launch.py'))),
+        (os.path.join('share',package_name,'docs'),glob(os.path.join('docs','*.md'))),
     ],
     install_requires=['setuptools'],
     zip_safe=True,
@@ -24,6 +25,7 @@ setup(
     entry_points={
         'console_scripts': [
             'laser_Avoidance_a1_X3 = yahboomcar_laser.laser_Avoidance_a1_X3:main',
+            'laser_Avoidance_4ROS = yahboomcar_laser.laser_Avoidance_4ROS:main',
             'laser_Avoidance_4ROS_R2 = yahboomcar_laser.laser_Avoidance_4ROS_R2:main',
             'laser_Avoidance_a1_R2 = yahboomcar_laser.laser_Avoidance_a1_R2:main',
             'laser_Tracker_a1_X3 = yahboomcar_laser.laser_Tracker_a1_X3:main',

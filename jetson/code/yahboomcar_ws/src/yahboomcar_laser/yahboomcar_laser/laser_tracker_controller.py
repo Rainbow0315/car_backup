@@ -152,14 +152,14 @@ class LaserTrackerController:
         response_dist=0.55,
         max_linear=0.5,
         max_angular=1.0,
-        search_angle=24.0,
-        recapture_angle=42.0,
+        search_angle=20.0,
+        recapture_angle=24.0,
         recapture_frames=15,
         linear_deadband=0.04,
         angular_deadband_deg=2.0,
         command_smooth=0.35,
         min_distance=0.12,
-        max_distance=None,
+        max_distance=1.0,
         recapture_angular=0.22,
     ):
         self.layout = layout

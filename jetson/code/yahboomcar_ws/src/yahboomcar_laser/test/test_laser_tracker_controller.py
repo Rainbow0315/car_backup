@@ -16,7 +16,7 @@ def test_rear_front_tracker_uses_narrow_search_angle_to_ignore_side_clutter():
         ranges,
         angles,
         layout="rear_front",
-        search_angle=24.0,
+        search_angle=20.0,
         response_dist=0.55,
         min_distance=0.12,
         max_distance=1.2,
@@ -37,7 +37,7 @@ def test_tracker_deadband_holds_position_when_target_is_centered():
     controller = LaserTrackerController(
         layout="rear_front",
         response_dist=0.55,
-        search_angle=24.0,
+        search_angle=20.0,
         command_smooth=1.0,
     )
 
@@ -86,6 +86,34 @@ def test_recapture_can_relock_near_last_target_outside_normal_search_angle():
     assert decision.state == "track"
     assert decision.target is not None
     assert math.isclose(decision.target.error_deg, 30.0)
+
+
+def test_default_recapture_window_ignores_far_side_wall_candidate():
+    controller = LaserTrackerController(
+        layout="rear_front",
+        response_dist=0.55,
+        command_smooth=1.0,
+    )
+
+    controller.compute([0.6], [-178.0], dt=0.05)
+    decision = controller.compute([0.62], [-142.0], dt=0.05)
+
+    assert decision.state == "recapture"
+    assert decision.target is None
+
+
+def test_default_target_distance_rejects_far_wall_candidate():
+    target = select_target(
+        [1.15],
+        [-180.0],
+        layout="rear_front",
+        search_angle=20.0,
+        response_dist=0.55,
+        min_distance=0.12,
+        max_distance=1.0,
+    )
+
+    assert target is None
 
 
 def test_front_zero_layout_preserves_original_turn_direction_sign():

@@ -16,7 +16,7 @@ ros2 run icar_laser laser_Tracker_a1_X3
 
 1. 缩小目标搜索角度
 
-   原逻辑会在较宽角度里直接取最近点，容易把侧边障碍或墙角当成跟随目标。现在默认只在车头前方约 `24` 度范围内寻找目标，并且按“距离接近期望距离、角度靠近中心、与上一帧连续”综合打分。
+   原逻辑会在较宽角度里直接取最近点，容易把侧边障碍或墙角当成跟随目标。现在默认只在车头前方约 `20` 度范围内寻找目标，并且按“距离接近期望距离、角度靠近中心、与上一帧连续”综合打分。
 
 2. 优化 PID 减少抖动
 
@@ -24,7 +24,7 @@ ros2 run icar_laser laser_Tracker_a1_X3
 
 3. 目标丢失后的重捕逻辑
 
-   目标短暂丢失时，小车不会立刻崩溃或乱跑，而是朝上一次目标方向低速转动，在较大的重捕角度内尝试重新锁定；连续丢失超过设定帧数后停车。
+   目标短暂丢失时，小车不会立刻乱跑，而是朝上一次目标方向低速转动，并且只在更窄的重捕角度内尝试重新锁定；连续丢失超过设定帧数后停车。
 
 4. 修复旧实现问题
 
@@ -36,15 +36,15 @@ ros2 run icar_laser laser_Tracker_a1_X3
 
 - `linear`：最大前后跟随速度，默认 `0.35`
 - `angular`：最大转向角速度，默认 `0.85`
-- `LaserAngle`：正常跟随搜索角度，默认 `24.0`
+- `LaserAngle`：正常跟随搜索角度，默认 `20.0`
 - `ResponseDist`：期望跟随距离，默认 `0.55`
 - `Switch`：跟随开关，默认 `False`
 
 新增参数：
 
 - `TargetMinDist`：目标最小有效距离，默认 `0.12`
-- `TargetMaxDist`：目标最大有效距离，默认 `1.2`
-- `RecaptureAngle`：目标丢失后的重捕角度，默认 `42.0`
+- `TargetMaxDist`：目标最大有效距离，默认 `1.0`
+- `RecaptureAngle`：目标丢失后的重捕角度，默认 `24.0`
 - `RecaptureFrames`：连续丢失多少帧后停止重捕，默认 `15`
 - `RecaptureAngular`：重捕时的低速旋转角速度，默认 `0.22`
 - `CommandSmooth`：输出速度平滑系数，默认 `0.35`
@@ -77,13 +77,13 @@ ros2 run yahboomcar_laser laser_Tracker_a1_X3 --ros-args -p Debug:=true
 如果容易跟到旁边障碍：
 
 ```bash
-ros2 run yahboomcar_laser laser_Tracker_a1_X3 --ros-args -p LaserAngle:=18.0 -p TargetMaxDist:=1.0
+ros2 run yahboomcar_laser laser_Tracker_a1_X3 --ros-args -p LaserAngle:=16.0 -p TargetMaxDist:=0.9 -p RecaptureAngle:=18.0
 ```
 
-如果目标稍微偏离后容易丢：
+如果目标稍微偏离后容易丢，可以临时略微放宽，但不要一次放太大：
 
 ```bash
-ros2 run yahboomcar_laser laser_Tracker_a1_X3 --ros-args -p RecaptureAngle:=50.0 -p RecaptureFrames:=20
+ros2 run yahboomcar_laser laser_Tracker_a1_X3 --ros-args -p LaserAngle:=24.0 -p RecaptureAngle:=30.0 -p RecaptureFrames:=20
 ```
 
 如果跟随时左右抖动：
